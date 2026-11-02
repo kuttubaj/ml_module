@@ -1,0 +1,14 @@
+{
+  "selected_model": "Gradient Boosting",
+  "threshold": 0.85,
+  "test_roc_auc": 0.9099593823823393,
+  "test_pr_auc": 0.7979706423524839,
+  "test_precision": 0.9775596072931276,
+  "test_recall": 0.14505723204994797,
+  "test_business_cost": 4268,
+  "cost_definition": "10 × false positives + 1 × false negatives",
+  "tn": 12659,
+  "fp": 16,
+  "fn": 4108,
+  "tp": 697
+}

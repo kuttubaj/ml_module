@@ -1,0 +1,17 @@
+{
+  "original_rows": 119390,
+  "rows_after_exact_duplicate_removal": 87396,
+  "exact_duplicates_removed": 31994,
+  "target_cancellation_rate": 0.27489816467572886,
+  "missing_values_after_read": {
+    "country": 452
+  },
+  "dropped_as_leakage_or_post_booking": [
+    "reservation_status",
+    "reservation_status_date",
+    "assigned_room_type",
+    "booking_changes",
+    "company"
+  ],
+  "split": "80/20 stratified holdout; 5-fold StratifiedKFold on training data"
+}
